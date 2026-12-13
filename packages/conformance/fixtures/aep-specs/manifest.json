@@ -1,9 +1,9 @@
 {
-  "source": "https://github.com/aep-foundation/aep-specs/tree/49d20f627d431371e21d3edf112755b18dde5b0e/ietf",
+  "source": "https://github.com/aep-foundation/aep-specs/tree/4c4f19dfddf18ea21d3886cd885c8d975c062bd6/ietf",
   "source_repository": "https://github.com/aep-foundation/aep-specs",
-  "source_revision": "49d20f627d431371e21d3edf112755b18dde5b0e",
+  "source_revision": "4c4f19dfddf18ea21d3886cd885c8d975c062bd6",
   "source_directory": "ietf",
-  "artifact_revision": "sha256:b5386052eaf3656c9f5b04fa46bce8556e1d90528d9d3f81b2c1fdb29aca13f4",
+  "artifact_revision": "sha256:0852725b088212493cdb9059852e9a56cce75e62643f44ad8e217d52a64365bf",
   "generated_by": "scripts/sync-aep-spec-artifacts.mjs",
   "artifacts": {
     "examples": [

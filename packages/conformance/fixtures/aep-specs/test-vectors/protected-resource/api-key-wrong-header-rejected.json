@@ -4,7 +4,7 @@
   "description": "The Service-selected Grant response header is authoritative; a conventional alias is not accepted.",
   "drafts": [
     "draft-kavian-agent-enrollment-protocol-05",
-    "draft-kavian-aep-api-key-session-credential-04"
+    "draft-kavian-aep-api-key-session-credential-05"
   ],
   "category": "protected-resource",
   "applicability": {
