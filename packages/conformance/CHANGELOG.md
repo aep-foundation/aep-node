@@ -1,5 +1,11 @@
 # @aep-foundation/conformance
 
+## 0.6.2
+
+### Patch Changes
+
+- [#72](https://github.com/aep-foundation/aep-node/pull/72) [`7304c5a`](https://github.com/aep-foundation/aep-node/commit/7304c5ab40390361df6fe3e9ac60d57e5dec1736) Thanks [@nkavian](https://github.com/nkavian)! - Update the bundled registry and conformance vector references to the revision 05 API key, Basic, and OAuth session credential drafts.
+
 ## 0.6.1
 
 ### Patch Changes
